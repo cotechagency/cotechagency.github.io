@@ -21,6 +21,16 @@ Contact: cotechagency@gmail.com
 
 ## Adding a new game
 
+**Start with `NEW-GAME-CHECKLIST.md`** — the full step-by-step for every new
+game (website, Play Console, Play Games, AdMob, store listing, testing).
+For the website part, one command does it all:
+
+```
+python tools/new-game.py --name "Game Name" --package com.cotechagency.gamename --description "One line about the game."
+```
+
+Manual alternative:
+
 The hero has no games in it — it is studio branding only, so the number of games never affects it. The games grid below expands automatically: game cards wrap into new rows for 10, 20 or more games.
 
 1. Put the new game's icon and feature graphic in `assets/games/` (WebP recommended).
