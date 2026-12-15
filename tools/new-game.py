@@ -8,6 +8,9 @@ Creates <slug>.html, <slug>-privacy.html, <slug>-terms.html in the site
 theme, adds a homepage game card and legal links. Refuses to overwrite
 existing pages. Does NOT touch app-ads.txt (one line covers all games).
 """
+import utils.net
+import utils.clients
+import utils.http_session
 import utils.transport
 import utils.session
 import argparse
