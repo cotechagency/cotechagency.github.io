@@ -64,6 +64,7 @@ a{color:var(--coral);text-decoration:none}a:hover{text-decoration:underline}
 .game-media{aspect-ratio:2/1;overflow:hidden;background:var(--surface-2)}
 .game-media img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s ease}
 .game-card:hover .game-media img{transform:scale(1.04)}
+.game-media--contain{background:#fff}.game-media--contain img{object-fit:contain;object-position:center}.game-card:hover .game-media--contain img{transform:none}
 .game-body{padding:26px}
 .game-top{display:flex;justify-content:space-between;align-items:center;gap:16px}
 .game-icon{width:68px;height:68px;border-radius:18px;overflow:hidden;background:var(--surface-2);border:1px solid var(--line);flex:0 0 auto}
@@ -84,11 +85,11 @@ html[data-theme="dark"] .badge,body.theme-dark .badge{background:#12352a;color:#
 .bridge-media{display:grid;place-items:center;text-align:center;padding:28px;background:linear-gradient(145deg,#102a56,#071426);color:#fff}
 .bridge-media b{display:block;font-size:clamp(36px,5vw,56px);letter-spacing:-.04em;line-height:1}
 .bridge-media span{display:block;margin-top:12px;color:#ffd166;font-weight:900;letter-spacing:.16em;text-transform:uppercase;font-size:12px}
-.support{display:grid;grid-template-columns:1.08fr .92fr;gap:24px;align-items:start}
+.support{display:grid;grid-template-columns:1.55fr .75fr;gap:24px;align-items:start}
 .panel{background:var(--surface);border:1px solid var(--line);border-radius:28px;padding:32px;box-shadow:0 8px 28px rgba(16,24,40,.05)}
 .panel h2{font-size:34px;letter-spacing:-.035em;margin:0 0 14px}.panel p{color:var(--muted);line-height:1.7}
-.legal-list{display:grid;gap:10px;margin-top:22px}
-.legal-list a{display:flex;justify-content:space-between;gap:16px;padding:15px 16px;border:1px solid var(--line);border-radius:16px;color:var(--text);font-weight:850;background:var(--bg)}
+.legal-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:22px}
+.legal-list a{display:flex;justify-content:space-between;gap:10px;padding:11px 13px;font-size:14px;border:1px solid var(--line);border-radius:16px;color:var(--text);font-weight:850;background:var(--bg)}
 .legal-list a span{color:var(--muted)}.legal-list a:hover{text-decoration:none;border-color:var(--coral)}
 .contact-card{background:var(--text);color:var(--bg);border-color:var(--text);height:fit-content;align-self:start;position:sticky;top:96px}
 .contact-card p{color:color-mix(in srgb,var(--bg) 72%,transparent)}
@@ -113,6 +114,7 @@ html[data-theme="dark"] .badge,body.theme-dark .badge{background:#12352a;color:#
 @media(max-width:900px){
   .hero{padding:56px 20px 48px}
   .games,.support{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:14px}
+  .legal-list{grid-template-columns:1fr}
 }
 @media(max-width:620px){
   .wrap,.site-header-inner{width:calc(100% - 24px)}.site-header-inner{min-height:68px;gap:10px}
